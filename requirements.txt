@@ -1,0 +1,8 @@
+# The only dependency in this course.
+#
+# Install the CPU build. It is a much smaller download and quill is
+# small enough to train on a laptop without a graphics card.
+#
+#   pip install --index-url https://download.pytorch.org/whl/cpu torch
+#
+torch>=2.0

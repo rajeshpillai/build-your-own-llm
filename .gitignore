@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+
+# The dataset slice. We download it, we never commit it.
+# TinyStories is CDLA-Sharing-1.0, so it stays where it came from.
+data/
+
+# Trained weights and the tokenizer vocabulary.
+out/
+*.pt
